@@ -285,7 +285,7 @@
 11:$483A	appearance	ウマのえのまきもの	Horse Scroll
 11:$4844	appearance	ヒツジのえのまきもの	Sheep Scroll
 11:$4850	appearance	サルのえのまきもの	Monkey Scroll
-11:$485A	appearance	ニワトリのえのまきもの	Rooster Scroll
+11:$485A	appearance	ニワトリのえのまきもの	Chicken Scroll
 11:$4866	appearance	イヌのえのまきもの	Dog Scroll
 11:$4870	appearance	イノシシのえのまきもの	Boar Scroll
 11:$487C	appearance	ネコのえのまきもの	Cat Scroll
@@ -479,7 +479,7 @@
 11:$4F5F	npc	ポチ	Pochi
 11:$4F63	npc	むらおさ	Village Chief
 11:$4F68	npc	ナギ	Nagi
-11:$4F6C	npc	ニワトリ	Rooster
+11:$4F6C	npc	ニワトリ	Chicken
 11:$4F71	npc	かんぬし	Shrine Priest
 11:$4F76	npc	ぱしりのゴン	Gon the Gofer
 11:$4F7F	npc	おかみ	Innkeeper
