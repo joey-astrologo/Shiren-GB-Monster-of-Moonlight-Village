@@ -196,7 +196,7 @@
 194	11:$483A	9	ウマのえのまきもの	Horse Scroll	
 195	11:$4844	11	ヒツジのえのまきもの	Sheep Scroll	
 196	11:$4850	9	サルのえのまきもの	Monkey Scroll	
-197	11:$485A	11	ニワトリのえのまきもの	Rooster Scroll	
+197	11:$485A	11	ニワトリのえのまきもの	Chicken Scroll	
 198	11:$4866	9	イヌのえのまきもの	Dog Scroll	
 199	11:$4870	11	イノシシのえのまきもの	Boar Scroll	
 200	11:$487C	9	ネコのえのまきもの	Cat Scroll	
@@ -378,7 +378,7 @@
 376	11:$4F5F	3	ポチ	Pochi	
 377	11:$4F63	4	むらおさ	Village Chief	
 378	11:$4F68	3	ナギ	Nagi	
-379	11:$4F6C	4	ニワトリ	Rooster	
+379	11:$4F6C	4	ニワトリ	Chicken	
 380	11:$4F71	4	かんぬし	Shrine Priest	
 381	11:$4F76	8	ぱしりのゴン	Gon the Gofer	
 382	11:$4F7F	3	おかみ	Innkeeper	
@@ -532,7 +532,7 @@
 530	11:$6465	13	フミのはは「ううう・・・」	Fumi's Mom: Ohhh...	
 531	11:$6473	38	だいくのキンジ「くそっ オロチさえ<br> いなけりゃ こんなことには・・・」	Kinji: Damn it, if it weren't<br> for Orochi, none of this<br> would have happened...	
 532	11:$649A	83	むらおさ「このむらは オロチという<br> かいぶつに しはいされておる。<end><brk> ねんにいちど おさないこどもを<br> いけにえに ささげなければ ならぬ<br> のじゃ」	Chief: This village is ruled<br> by a monster called Orochi.<end><brk> Once a year we must offer<br> up a young child as a<br> sacrifice.	
-533	11:$64EE	11	ニワトリ「コケーッ！」	Rooster: Cock-a-doodle-doo!	
+533	11:$64EE	11	ニワトリ「コケーッ！」	Chicken: Cock-a-doodle-doo!	
 534	11:$64FA	76	おかみ「あらっ おきゃくさん？<end><brk> えっ ちがうの。いやね よそからの<br> きゃくなんて めったに こないから<br> はっきりいって ヒマでヒマで・・」	Innkeeper: Oh, a guest?<end><brk> Oh, you're not? What a<br> shame. We almost never get<br> visitors from outside.<end><brk> To be honest, I'm bored out<br> of my mind...	
 535	11:$6547	51	うらないオババ「オロチは<br>『クヨウとうげ』に すんでおる。<br> てしたの かいぶつとともにな」	Old Seer: Orochi lives at Kuyo<br> Pass,<end><brk> along with the monsters that<br> serve him.	
 536	11:$657B	176	だいくのマサ「このさきは<br> 『クヨウとうげ』っていってな<br> とてもキケンなところなんだ。<end><brk> どうしてもというのなら いくまえに<br> じんじゃによりな。かんぬしさまが<br> いろいろ おしえてくれるぜ。<end><brk> あと クヨウとうげは、みちが<br> 3つに わかれているんだ。<end><brk> そこのカンバンのちずを みれば<br> みちを えらべるぜ」	Masa: Up ahead is a<br> dangerous place called Kuyo<br> Pass.<end><brk> If you're determined to go,<br> stop at the shrine first.<end><brk> The Shrine Priest can teach<br> you a few things.<end><brk> Kuyo Pass also splits into<br> three roads.<end><brk> Check the map on that sign<br> to choose one.	
@@ -1245,16 +1245,16 @@
 1243	14:$72B4	22	ポチ「ワン！<br> （がんばろうぜ！）」	Pochi: Woof! (Let's do this!)	
 1244	14:$72CB	30	ポチ「ワン、ワワン！<br> （<var>なら、おれに<br> まかせろ！）」	Pochi: Woof, wuff!<br> (Leave <var> to me!)	
 1245	14:$72EA	26	ポチ「クウン・・・<br> （もう ダメだ・・・）」	Pochi: Whine... (I can't go<br> on...)	
-1246	14:$7305	11	ニワトリ「コケーッ！」	Rooster: Cock-a-doodle-doo!	
-1247	14:$7311	158	コッパ「ワタシは しじょうさいきょう<br> のニワトリッ。<end>はっきりいって<br> ワタシは つよいッ！<end><brk> いままで だまって みてきたけど<br> むらびとの だらしなさときたら<br> もう あきれかえるワ！<end><brk> むらびとたちが いかないのなら<br> このワタシが なかまになるッ！・・<br> だってさ。どうする？」	Koppa: I am the strongest<br> Rooster in history!<end><brk> To put it plainly, I am<br> strong!<end><brk> I've watched in silence until<br> now,<end><brk> but these useless villagers<br> are simply unbearable!<end><brk> If they won't go, then I<br> shall be your companion!<end><brk> That's what he says. What do<br> you want to do?	
-1248	14:$73B0	26	<cEC:08>ニワトリを なかまにしますか？<br>▶はい<br> いいえ	<cEC:08>Let the Rooster join?<br><$81>Yes<br>  No	
-1249	14:$73CE	19	<cE0:28>ニワトリが なかまになった！<mode1>ッ	<cE0:28>The Rooster joined you!<mode1><$78>	
-1250	14:$73E2	45	ニワトリ「コケーッ！<br> （ワタシは さいきょうのニワトリ。<br> なかまとして つれてけ！）」	Rooster: Cock-a-doodle-doo!<end><brk> (I am the mightiest Rooster!<br> Take me with you!)	
-1251	14:$7410	184	コッパ「ワタシは しじょうさいきょう<br> のニワトリッ。<end>はっきりいって<br> ワタシは つよいッ！<end><brk> いままで だまって みてきたけど<br> むらびとの だらしなさときたら<br> もう あきれかえるワ！<end><brk> むらびとたちが いかないのなら<br> このワタシが なかまになるッ！・・<end><brk> と おもったけど すでになかまが<br> いるなら いいや・・・だってさ」	Koppa: I am the strongest<br> Rooster in history!<end><brk> To put it plainly, I am<br> strong!<end><brk> I've watched in silence until<br> now,<end><brk> but these useless villagers<br> are simply unbearable!<end><brk> If they won't go, then I<br> shall be your companion!...<end><brk> is what he thought, but since<br> you already have a<br> companion,<end><brk> never mind.	
-1252	14:$74C9	78	ニワトリ「コケーッ！<br> （ワタシは さいきょうのニワトリ。<br> なかまとして つれてけ！<end><brk> と おもったけど すでになかまが<br> いるなら いいっ！）」	Rooster: Cock-a-doodle-doo!<end><brk> (I am the mightiest Rooster!<br> Take me with you!<end><brk> ...or I would say that, but<br> you already have someone.<br> So be it!)	
-1253	14:$7518	33	ニワトリ「コッコッコッコッ！<br> （ムテキのちからをみせてやる！）」	Rooster: Cluck cluck cluck!<br> (Witness my invincible<br> power!)	
-1254	14:$753A	48	ニワトリ「コケーッ！ コケーッ！<br> （<var>など、しょせん<br> ザコッ！ オロチを だせッ！）」	Rooster: Cock-a-doodle-doo!<br> Cock-a-doodle-doo!<end><brk> (<var> is mere<br> small fry! Bring me Orochi!)	
-1255	14:$756B	53	ニワトリ「ゴフッ、コケコケコ・・・<br> （グフッ このワタシも ついに<br> ちからつきるときが・・・）」	Rooster: Guh, cluck cluck...<end><brk> (Guh... Even I have finally<br> run out of strength...)	
+1246	14:$7305	11	ニワトリ「コケーッ！」	Chicken: Cock-a-doodle-doo!	
+1247	14:$7311	158	コッパ「ワタシは しじょうさいきょう<br> のニワトリッ。<end>はっきりいって<br> ワタシは つよいッ！<end><brk> いままで だまって みてきたけど<br> むらびとの だらしなさときたら<br> もう あきれかえるワ！<end><brk> むらびとたちが いかないのなら<br> このワタシが なかまになるッ！・・<br> だってさ。どうする？」	Koppa: I am the strongest<br> Chicken in history!<end><brk> To put it plainly, I am<br> strong!<end><brk> I've watched in silence until<br> now,<end><brk> but these useless villagers<br> are simply unbearable!<end><brk> If they won't go, then I<br> shall be your companion!<end><brk> That's what he says. What do<br> you want to do?	
+1248	14:$73B0	26	<cEC:08>ニワトリを なかまにしますか？<br>▶はい<br> いいえ	<cEC:08>Let the Chicken join?<br><$81>Yes<br>  No	
+1249	14:$73CE	19	<cE0:28>ニワトリが なかまになった！<mode1>ッ	<cE0:28>The Chicken joined you!<mode1><$78>	
+1250	14:$73E2	45	ニワトリ「コケーッ！<br> （ワタシは さいきょうのニワトリ。<br> なかまとして つれてけ！）」	Chicken: Cock-a-doodle-doo!<end><brk> (I am the mightiest Chicken!<br> Take me with you!)	
+1251	14:$7410	184	コッパ「ワタシは しじょうさいきょう<br> のニワトリッ。<end>はっきりいって<br> ワタシは つよいッ！<end><brk> いままで だまって みてきたけど<br> むらびとの だらしなさときたら<br> もう あきれかえるワ！<end><brk> むらびとたちが いかないのなら<br> このワタシが なかまになるッ！・・<end><brk> と おもったけど すでになかまが<br> いるなら いいや・・・だってさ」	Koppa: I am the strongest<br> Chicken in history!<end><brk> To put it plainly, I am<br> strong!<end><brk> I've watched in silence until<br> now,<end><brk> but these useless villagers<br> are simply unbearable!<end><brk> If they won't go, then I<br> shall be your companion!...<end><brk> is what he thought, but since<br> you already have a<br> companion,<end><brk> never mind.	
+1252	14:$74C9	78	ニワトリ「コケーッ！<br> （ワタシは さいきょうのニワトリ。<br> なかまとして つれてけ！<end><brk> と おもったけど すでになかまが<br> いるなら いいっ！）」	Chicken: Cock-a-doodle-doo!<end><brk> (I am the mightiest Chicken!<br> Take me with you!<end><brk> ...or I would say that, but<br> you already have someone.<br> So be it!)	
+1253	14:$7518	33	ニワトリ「コッコッコッコッ！<br> （ムテキのちからをみせてやる！）」	Chicken: Cluck cluck cluck!<br> (Witness my invincible<br> power!)	
+1254	14:$753A	48	ニワトリ「コケーッ！ コケーッ！<br> （<var>など、しょせん<br> ザコッ！ オロチを だせッ！）」	Chicken: Cock-a-doodle-doo!<br> Cock-a-doodle-doo!<end><brk> (<var> is mere<br> small fry! Bring me Orochi!)	
+1255	14:$756B	53	ニワトリ「ゴフッ、コケコケコ・・・<br> （グフッ このワタシも ついに<br> ちからつきるときが・・・）」	Chicken: Guh, cluck cluck...<end><brk> (Guh... Even I have finally<br> run out of strength...)	
 1256	14:$75A1	44	タンモモ「ニャーニャー<br> （ワガハイは、ぺケネコでし。<br> なかまに しましか？）」	Tanmomo: Mew, mew.<end><brk> (I'm a no-good kitty. Will<br> you make me your<br> companion?)	
 1257	14:$75CE	26	<cEC:08>タンモモを なかまにしますか？<br>▶はい<br> いいえ	<cEC:08>Let Tanmomo join you?<br><$81>Yes<br>  No	
 1258	14:$75EC	51	タンモモ「ニャーン！（ワガハイは<br> ぺケネコでし。タンモモ？・・・<br> ヘンな なまえでし！）」	Tanmomo: Meow!<end><brk> (I'm a no-good cat.<br> Tanmomo...? What a weird<br> name!)	
@@ -1279,7 +1279,7 @@
 1277	14:$78D0	16	<cEC:04>フミは、ねむっている。<br> <br>	<cEC:04>Fumi is asleep.<br> <br>	
 1278	14:$78E1	17	<cEC:04>ナギは、ねむっている。<br> <br>	<cEC:04>Nagi is asleep.<br> <br>	
 1279	14:$78F3	17	<cEC:04>ポチは、ねむっている。<br> <br>	<cEC:04>Pochi is asleep.<br> <br>	
-1280	14:$7905	18	<cEC:04>ニワトリは、ねむっている。<br> <br>	<cEC:04>The Rooster is asleep.<br> <br>	
+1280	14:$7905	18	<cEC:04>ニワトリは、ねむっている。<br> <br>	<cEC:04>The Chicken is asleep.<br> <br>	
 1281	14:$7918	18	<cEC:04>タンモモは、ねむっている。<br> <br>	<cEC:04>Tanmomo is asleep.<br> <br>	
 1282	14:$792B	21	<cEC:04>こどもマムルは、ねむっている。<br> <br>	<cEC:04>Baby Mamel is asleep.<br> <br>	
 1283	14:$7941	42	コッパ「ちょっと『りゅうの あぎと』<br> を しらべてから ここをでようぜ」	Koppa: Let's check out<br> Dragon's Maw before we<br> leave.	
@@ -1304,10 +1304,10 @@
 1302	14:$7C03	11	コッパ「・・・・・」	Koppa: .....	
 1303	14:$7C78	14	ふつうをポチをつれてクリア	Normal + Pochi	
 1304	14:$7C87	15	ふつうをタンモモをつれてクリア	Normal + Tanmomo	
-1305	14:$7C97	15	ふつうをニワトリをつれてクリア	Normal + Rooster	
+1305	14:$7C97	15	ふつうをニワトリをつれてクリア	Normal + Chicken	
 1306	14:$7CA7	17	むずかしいをポチをつれてクリア	Hard + Pochi	
 1307	14:$7CB9	18	むずかしいをタンモモをつれてクリア	Hard + Tanmomo	
-1308	14:$7CCC	18	むずかしいをニワトリをつれてクリア	Hard + Rooster	
+1308	14:$7CCC	18	むずかしいをニワトリをつれてクリア	Hard + Chicken	
 1309	14:$7CDF	17	ツキカゲむらからだっしゅつした	Escaped Moonlight	
 1310	14:$7CF1	17	ぼうけんが1000かいをこえた	1000+ adventures	
 1311	14:$7D03	19	90000ギタンいじょうでクリア	Clear 90000+ Gitan	
@@ -1334,7 +1334,7 @@
 1332	14:$7E45	16	999999ギタンもってクリア	Clear 999999 Gitan	
 1333	14:$7E56	10	タンモモにたおされた	Fell: Tanmomo	
 1334	14:$7E61	9	ポチにたおされた	Fell: Pochi	
-1335	14:$7E6B	10	ニワトリにたおされた	Fell: Rooster	
+1335	14:$7E6B	10	ニワトリにたおされた	Fell: Chicken	
 1336	14:$7E76	11	にせシレンにたおされた	Fell: Fake Shiren	
 1337	14:$7E82	21	えんとうをはめてごうせいツボをなげた	Far-shot Fusion Pot	
 1338	14:$7E98	7	ふつうをクリア	Cleared Normal	
