@@ -178,9 +178,9 @@
 14:$72B4	Pochi: Woof! (Let's do this!)
 14:$72CB	Pochi: Woof, wuff!<br>(Leave <var> to me!)
 14:$72EA	Pochi: Whine... (I can't go on...)
-14:$7518	Rooster: Cluck cluck cluck! (Witness my invincible power!)
-14:$753A	Rooster: Cock-a-doodle-doo! Cock-a-doodle-doo!<brk>(<var> is mere<br>small fry! Bring me Orochi!)
-14:$756B	Rooster: Guh, cluck cluck...<brk>(Guh... Even I have finally run out of strength...)
+14:$7518	Chicken: Cluck cluck cluck! (Witness my invincible power!)
+14:$753A	Chicken: Cock-a-doodle-doo! Cock-a-doodle-doo!<brk>(<var> is mere<br>small fry! Bring me Orochi!)
+14:$756B	Chicken: Guh, cluck cluck...<brk>(Guh... Even I have finally run out of strength...)
 14:$75EC	Tanmomo: Meow!<brk>(I'm a no-good cat. Tanmomo...? What a weird name!)
 14:$7620	Tanmomo: Mew, me-mew!<br>(<var> is no match!)
 14:$767A	Tanmomo: Me-me-mew... (I think I'm dying...)
@@ -189,7 +189,7 @@
 14:$78D0	=<cEC:04>Fumi is asleep.<br> <br>
 14:$78E1	=<cEC:04>Nagi is asleep.<br> <br>
 14:$78F3	=<cEC:04>Pochi is asleep.<br> <br>
-14:$7905	=<cEC:04>The Rooster is asleep.<br> <br>
+14:$7905	=<cEC:04>The Chicken is asleep.<br> <br>
 14:$7918	=<cEC:04>Tanmomo is asleep.<br> <br>
 14:$792B	=<cEC:04>Baby Mamel is asleep.<br> <br>
 
@@ -222,10 +222,10 @@
 # verifies the real screen plane-exact. 14:$7EE6 is extraction garbage, not a string.
 14:$7C78	=Normal + Pochi
 14:$7C87	=Normal + Tanmomo
-14:$7C97	=Normal + Rooster
+14:$7C97	=Normal + Chicken
 14:$7CA7	=Hard + Pochi
 14:$7CB9	=Hard + Tanmomo
-14:$7CCC	=Hard + Rooster
+14:$7CCC	=Hard + Chicken
 14:$7CDF	=Escaped Moonlight
 14:$7CF1	=1000+ adventures
 14:$7D03	=Clear 90000+ Gitan
@@ -252,7 +252,7 @@
 14:$7E45	=Clear 999999 Gitan
 14:$7E56	=Fell: Tanmomo
 14:$7E61	=Fell: Pochi
-14:$7E6B	=Fell: Rooster
+14:$7E6B	=Fell: Chicken
 14:$7E76	=Fell: Fake Shiren
 14:$7E82	=Far-shot Fusion Pot
 14:$7E98	=Cleared Normal
@@ -306,7 +306,7 @@
 11:$6465	Fumi's Mom: Ohhh...
 11:$6473	Kinji: Damn it, if it weren't for Orochi, none of this would have happened...
 11:$649A	Chief: This village is ruled by a monster called Orochi.<brk>Once a year we must offer up a young child as a sacrifice.
-11:$64EE	Rooster: Cock-a-doodle-doo!
+11:$64EE	Chicken: Cock-a-doodle-doo!
 11:$64FA	Innkeeper: Oh, a guest?<brk>Oh, you're not? What a shame. We almost never get visitors from outside.<brk>To be honest, I'm bored out of my mind...
 11:$6547	Old Seer: Orochi lives at Kuyo Pass,<brk>along with the monsters that serve him.
 11:$657B	Masa: Up ahead is a dangerous place called Kuyo Pass.<brk>If you're determined to go, stop at the shrine first.<brk>The Shrine Priest can teach you a few things.<brk>Kuyo Pass also splits into three roads.<brk>Check the map on that sign to choose one.
@@ -590,13 +590,13 @@
 14:$71D3	Pochi: Woof! Woof woof! Woof!<brk>(Let me come along too!)
 14:$71F6	Koppa: He says Fumi always petted him, so he owes her.<brk>He wanted to help too and join you...<brk>but since you already have a companion, never mind.
 14:$7270	Pochi: Woof! Woof woof! Woof!<brk>(I wanted to come along too...<brk>but since you already have someone, never mind.)
-14:$7305	Rooster: Cock-a-doodle-doo!
-14:$73B0	=<cEC:08>Let the Rooster join?<br><$81>Yes<br> No
-14:$73CE	<cE0:28>The Rooster joined you!<mode1><$78>
-14:$7311	Koppa: I am the strongest rooster in history!<brk>To put it plainly, I am strong!<brk>I've watched in silence until now,<brk>but these useless villagers are simply unbearable!<brk>If they won't go, then I shall be your companion!<brk>That's what he says. What do you want to do?
-14:$73E2	Rooster: Cock-a-doodle-doo!<brk>(I am the mightiest rooster! Take me with you!)
-14:$7410	Koppa: I am the strongest rooster in history!<brk>To put it plainly, I am strong!<brk>I've watched in silence until now,<brk>but these useless villagers are simply unbearable!<brk>If they won't go, then I shall be your companion!...<brk>is what he thought, but since you already have a companion,<brk>never mind.
-14:$74C9	Rooster: Cock-a-doodle-doo!<brk>(I am the mightiest rooster! Take me with you!<brk>...or I would say that, but you already have someone. So be it!)
+14:$7305	Chicken: Cock-a-doodle-doo!
+14:$73B0	=<cEC:08>Let the Chicken join?<br><$81>Yes<br> No
+14:$73CE	<cE0:28>The Chicken joined you!<mode1><$78>
+14:$7311	Koppa: I am the strongest Chicken in history!<brk>To put it plainly, I am strong!<brk>I've watched in silence until now,<brk>but these useless villagers are simply unbearable!<brk>If they won't go, then I shall be your companion!<brk>That's what he says. What do you want to do?
+14:$73E2	Chicken: Cock-a-doodle-doo!<brk>(I am the mightiest Chicken! Take me with you!)
+14:$7410	Koppa: I am the strongest Chicken in history!<brk>To put it plainly, I am strong!<brk>I've watched in silence until now,<brk>but these useless villagers are simply unbearable!<brk>If they won't go, then I shall be your companion!...<brk>is what he thought, but since you already have a companion,<brk>never mind.
+14:$74C9	Chicken: Cock-a-doodle-doo!<brk>(I am the mightiest Chicken! Take me with you!<brk>...or I would say that, but you already have someone. So be it!)
 14:$75A1	Tanmomo: Mew, mew.<brk>(I'm a no-good kitty. Will you make me your companion?)
 14:$75CE	=<cEC:08>Let Tanmomo join you?<br><$81>Yes<br> No
 14:$7645	Tanmomo: Mew mew? Mewww!<brk>(Huh? Well, it's your fault for standing there!)
