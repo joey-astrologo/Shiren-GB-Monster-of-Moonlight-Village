@@ -189,7 +189,7 @@
 14:$78D0	=<cEC:04>Fumi is asleep.<br> <br>
 14:$78E1	=<cEC:04>Nagi is asleep.<br> <br>
 14:$78F3	=<cEC:04>Pochi is asleep.<br> <br>
-14:$7905	=<cEC:04>The Chicken is asleep.<br> <br>
+14:$7905	=<cEC:04>The chicken is asleep.<br> <br>
 14:$7918	=<cEC:04>Tanmomo is asleep.<br> <br>
 14:$792B	=<cEC:04>Baby Mamel is asleep.<br> <br>
 
@@ -591,8 +591,8 @@
 14:$71F6	Koppa: He says Fumi always petted him, so he owes her.<brk>He wanted to help too and join you...<brk>but since you already have a companion, never mind.
 14:$7270	Pochi: Woof! Woof woof! Woof!<brk>(I wanted to come along too...<brk>but since you already have someone, never mind.)
 14:$7305	Chicken: Cock-a-doodle-doo!
-14:$73B0	=<cEC:08>Let the Chicken join?<br><$81>Yes<br> No
-14:$73CE	<cE0:28>The Chicken joined you!<mode1><$78>
+14:$73B0	=<cEC:08>Let the chicken join?<br><$81>Yes<br> No
+14:$73CE	<cE0:28>The chicken joined you!<mode1><$78>
 14:$7311	Koppa: I am the strongest Chicken in history!<brk>To put it plainly, I am strong!<brk>I've watched in silence until now,<brk>but these useless villagers are simply unbearable!<brk>If they won't go, then I shall be your companion!<brk>That's what he says. What do you want to do?
 14:$73E2	Chicken: Cock-a-doodle-doo!<brk>(I am the mightiest Chicken! Take me with you!)
 14:$7410	Koppa: I am the strongest Chicken in history!<brk>To put it plainly, I am strong!<brk>I've watched in silence until now,<brk>but these useless villagers are simply unbearable!<brk>If they won't go, then I shall be your companion!...<brk>is what he thought, but since you already have a companion,<brk>never mind.
